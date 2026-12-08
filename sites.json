@@ -38,15 +38,6 @@
       "status": "online"
     },
     {
-      "titulo": "Programa de Ideias",
-      "descricao": "Registre e acompanhe ideias de melhoria da fábrica.",
-      "url": "https://programaideias.vercel.app/",
-      "categoria": "Melhoria contínua",
-      "icone": "💡",
-      "cor": "possibility",
-      "status": "online"
-    },
-    {
       "titulo": "Inspeção de Ferramentas",
       "descricao": "Registro e controle das inspeções de ferramentas.",
       "url": "https://inspecao-ferramentas.vercel.app/",

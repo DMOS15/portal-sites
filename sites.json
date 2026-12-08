@@ -49,7 +49,7 @@
     },
     {
       "titulo": "Guia de Descarte",
-      "descricao": "Digite o nome do resíduo e veja em qual lixeira descartar: 76 itens com filtro por tipo de lixeira.",
+      "descricao": "Digite o nome do resíduo e veja em qual lixeira descartar. 76 itens, com filtro por tipo de lixeira.",
       "url": "https://camargosjsamuel.github.io/guia-descarte/",
       "categoria": "Meio ambiente",
       "icone": "♻️",
@@ -58,7 +58,7 @@
     },
     {
       "titulo": "Etiqueta de LOTOTO",
-      "descricao": "Formulário para solicitar etiquetas de bloqueio e sinalização (LOTOTO).",
+      "descricao": "Peça sua etiqueta pessoal de bloqueio (LOTOTO): preencha nome, telefone e área, envie uma foto e receba a etiqueta pronta, sem login.",
       "url": "https://script.google.com/macros/s/AKfycbwKLnKwrJVDFsDRouJzspqKGk_nZ5CNluIAduLCu7DBHFgMFsIRomIx-e4pygHshQuzWw/exec",
       "categoria": "Segurança",
       "icone": "🔒",

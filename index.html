@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portal Geral de Sites · JDE Peet's Piumhi</title>
+<meta name="description" content="Portal geral que reúne todos os sites da fábrica de Piumhi: treinamentos, PTW, LAIA, crachás, ideias e inspeções.">
+<meta name="theme-color" content="#3F3A31">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="blobs" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+
+<header class="topo">
+  <div class="topo-in">
+    <img class="logo" id="logo" src="assets/jde-peets-claro.png" alt="JDE Peet's">
+    <button class="tema" id="tema" type="button" aria-label="Alternar tema"><span id="temaIc">☀</span><span id="temaTx">Modo claro</span></button>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <p class="eyebrow">Piumhi Factory · SHE</p>
+    <h1>Portal Geral<br><span>de Sites</span></h1>
+    <p class="sub">Todos os nossos sites em um só lugar. Escolha onde quer ir.</p>
+    <div class="busca">
+      <span aria-hidden="true">⌕</span>
+      <input id="busca" type="search" placeholder="Buscar site…" autocomplete="off" aria-label="Buscar site">
+    </div>
+    <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoria"></div>
+  </section>
+
+  <section class="grade" id="grade" aria-live="polite"></section>
+  <p class="vazio" id="vazio" hidden>Nenhum site encontrado.</p>
+</main>
+
+<footer class="rodape">
+  <img src="assets/kdp-coffee-ou.png" alt="KDP Coffee Operating Unit">
+  <p>JDE Peet's · Piumhi Factory · <span id="total"></span></p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,59 @@
+{
+  "_como_adicionar": "Para adicionar um site, copie um bloco abaixo, cole no fim da lista 'sites' e troque os campos. Salve: o portal atualiza sozinho. Cores aceitas: focus, ambition, freedom, direction, possibility, mocha. status: 'online' ou 'breve'.",
+  "sites": [
+    {
+      "titulo": "SHECard · Portal de Treinamentos",
+      "descricao": "Consulte treinamentos, validades e conformidade de colaboradores e terceiros da fábrica.",
+      "url": "https://dmos15.github.io/treinamentos-colaboradores/",
+      "categoria": "Treinamentos",
+      "icone": "🎓",
+      "cor": "focus",
+      "status": "online"
+    },
+    {
+      "titulo": "Matriz de PTW",
+      "descricao": "Matriz de Permissão de Trabalho: solicitantes, supervisores e responsáveis de área.",
+      "url": "https://ptw-matriz.vercel.app/",
+      "categoria": "Segurança",
+      "icone": "🦺",
+      "cor": "ambition",
+      "status": "online"
+    },
+    {
+      "titulo": "LAIA Piumhi",
+      "descricao": "Aspectos e impactos ambientais por área, com consulta rápida das atividades.",
+      "url": "https://laia-piumhi.vercel.app/",
+      "categoria": "Meio ambiente",
+      "icone": "🌿",
+      "cor": "direction",
+      "status": "online"
+    },
+    {
+      "titulo": "SHECard · Gerador de Crachás",
+      "descricao": "Monte e imprima crachás SHE de colaboradores e terceiros em PDF.",
+      "url": "https://shecard-nine.vercel.app/",
+      "categoria": "Treinamentos",
+      "icone": "🪪",
+      "cor": "freedom",
+      "status": "online"
+    },
+    {
+      "titulo": "Programa de Ideias",
+      "descricao": "Registre e acompanhe ideias de melhoria da fábrica.",
+      "url": "https://programaideias.vercel.app/",
+      "categoria": "Melhoria contínua",
+      "icone": "💡",
+      "cor": "possibility",
+      "status": "online"
+    },
+    {
+      "titulo": "Inspeção de Ferramentas",
+      "descricao": "Registro e controle das inspeções de ferramentas.",
+      "url": "https://inspecao-ferramentas.vercel.app/",
+      "categoria": "Segurança",
+      "icone": "🔧",
+      "cor": "mocha",
+      "status": "online"
+    }
+  ]
+}

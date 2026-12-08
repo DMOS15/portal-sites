@@ -17,7 +17,7 @@
     grade.innerHTML = lista.map(function (s, i) {
       var breve = s.status === 'breve' || !s.url;
       var tag = breve ? 'div' : 'a';
-      var href = breve ? '' : ' href="' + esc(s.url) + '" target="_blank" rel="noopener"';
+      var href = breve ? '' : ' href="' + esc(s.url) + '" target="_blank" rel="noopener"' + (s.pin_hash ? ' data-pin="' + esc(s.pin_hash) + '"' : '');
       return '<' + tag + ' class="cartao c-' + esc(s.cor || 'focus') + (breve ? ' breve' : '') + '"' + href +
         ' style="animation-delay:' + (i * 70) + 'ms">' +
         '<span class="ic" aria-hidden="true">' + esc(s.icone || '🔗') + '</span>' +
@@ -43,6 +43,23 @@
     cat = b.getAttribute('data-c'); montaFiltros(); render();
   });
   busca.addEventListener('input', render);
+
+  // cartões com PIN: pede o PIN antes de abrir (confere o hash SHA-256 salvo em sites.json)
+  function sha256(t) {
+    return crypto.subtle.digest('SHA-256', new TextEncoder().encode(t)).then(function (b) {
+      return Array.prototype.map.call(new Uint8Array(b), function (x) { return ('0' + x.toString(16)).slice(-2); }).join('');
+    });
+  }
+  grade.addEventListener('click', function (e) {
+    var a = e.target.closest('a[data-pin]'); if (!a) return;
+    e.preventDefault();
+    var pin = window.prompt('Digite o PIN para acessar este site:');
+    if (pin == null) return;
+    sha256(pin.trim()).then(function (h) {
+      if (h === a.getAttribute('data-pin')) window.open(a.href, '_blank', 'noopener');
+      else window.alert('PIN incorreto.');
+    });
+  });
 
   // efeito de brilho que segue o mouse
   grade.addEventListener('pointermove', function (e) {

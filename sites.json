@@ -1,5 +1,5 @@
 {
-  "_como_adicionar": "Para adicionar um site, copie um bloco abaixo, cole no fim da lista 'sites' e troque os campos. Salve: o portal atualiza sozinho. Cores aceitas: focus, ambition, freedom, direction, possibility, mocha. status: 'online' ou 'breve'.",
+  "_como_adicionar": "Para adicionar um site, copie um bloco abaixo, cole no fim da lista 'sites' e troque os campos. Salve: o portal atualiza sozinho. Cores aceitas: focus, ambition, freedom, direction, possibility, mocha. status: 'online' ou 'breve'. Para exigir PIN em um site, acrescente 'pin_hash' com o SHA-256 do PIN.",
   "sites": [
     {
       "titulo": "SHECard · Portal de Treinamentos",
@@ -35,7 +35,8 @@
       "categoria": "Treinamentos",
       "icone": "🪪",
       "cor": "freedom",
-      "status": "online"
+      "status": "online",
+      "pin_hash": "2e9777a554cbbcf03ca6aa1521e1f21b94754e84cd5e3267ced9f51a7fda8181"
     },
     {
       "titulo": "Inspeção de Ferramentas",
